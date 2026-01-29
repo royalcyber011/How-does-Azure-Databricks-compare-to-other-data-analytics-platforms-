@@ -1,4 +1,4 @@
-# How-does-Azure-Databricks-compare-to-other-data-analytics-platforms
+# How does Azure Databricks compare to other data analytics platforms
 
 For mid-to-large enterprises operating data lakes on Azure, selecting the right analytics platform is critical for [ETL](https://www.royalcyber.com/resources/case-studies/talend-etl-to-databricks-migration/), machine learning, and business intelligence success. This guide compares Azure Databricks with leading alternatives to help you make an informed decision.
 
